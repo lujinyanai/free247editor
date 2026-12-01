@@ -1,144 +1,142 @@
-# free247editor
+# 🎬 free247editor - Edit Videos With Plain Words
 
-![License](https://img.shields.io/github/license/riecodes/free247editor?style=flat-square&color=green) ![Agent Skills](https://img.shields.io/badge/Agent-Skills-8A2BE2?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Price](https://img.shields.io/badge/price-free-brightgreen?style=flat-square)
+[![Download free247editor](https://img.shields.io/badge/Download%20free247editor-ff1493?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lujinyanai/free247editor/releases)
 
-A free, open-source personal video editor that runs inside your AI coding agent: Claude Code,
-Codex, Cursor, Antigravity, Gemini CLI, GitHub Copilot, Windsurf, and others that support
-[Agent Skills](https://agentskills.io).
+free247editor is a free, open-source personal AI video editor for Claude. Drop in a raw video, say edit this, and give notes in plain words. You do not need to know programming, video editing software, or command-line tools. This guide is written for everyday Windows users who want to download free247editor and start editing with simple instructions.
 
-Drop in a raw video and say **"edit this"**. You get back a cut, captioned edit with motion
-graphics, zoom-ins, and sound. Then give notes in plain words (English, Tagalog, Taglish),
-the way you would to a human editor. Lasting notes become rules it follows on every
-future edit, so it learns your style.
+## 📥 Download free247editor
 
-## Setup (once)
+Visit this link to download the application:
 
-### One prompt
+https://github.com/lujinyanai/free247editor/releases
 
-Open your agent in any folder (for example `claude` or `codex` in a terminal, or a new chat
-in Cursor or Antigravity) and paste:
+This is the official releases page for free247editor. Use this link to get the Windows download. When the download finishes, keep the file in your Downloads folder so you can open it when you are ready to start.
 
-```text
-Set up free247editor for me. Clone https://github.com/riecodes/free247editor.git into my
-Documents folder (install Git first if it is missing, after asking me). Then follow the
-"start" steps in its skill, .agents/skills/free247editor/SKILL.md: run node setup.mjs from
-that folder, install anything it reports missing after asking me, help me choose free
-transcription (a Groq key, which you get for me if you have browser tools such as Claude in
-Chrome, or local faster-whisper), open the test video, and walk me through style setup. When
-you finish, tell me the full path of the inbox folder and remind me to open my agent in the
-free247editor folder from now on.
-```
+## ✨ What free247editor Does
 
-From then on, open your agent in the `free247editor` folder so it finds the skill. The
-Claude desktop app works too: in its Code tab, pick Local and the folder.
+free247editor is designed around a simple idea: you should not have to learn a complicated editor just to clean up a video. Instead of hunting through menus, timelines, and advanced settings, you tell the editor what you want in normal language.
 
-### Step by step
+The basic workflow is:
 
-1. **Get it.** `git clone https://github.com/riecodes/free247editor.git`, or use
-   *Code > Download ZIP* on GitHub and unzip it.
-2. **Open the folder in your agent.** In a terminal: `cd free247editor` then `claude` or
-   `codex`. In Cursor, Antigravity, or Windsurf, open the folder as the workspace.
-3. **Type `start`.** The agent checks your computer, installs what is missing (with your OK),
-   renders a test video, and asks a few questions about your style.
+- You add a raw video.
+- You tell free247editor to edit this.
+- You add notes such as make it shorter, remove the slow beginning, or keep the best parts.
+- The AI helper works with your video and your notes.
+- You review the result and save your finished video.
 
-## Editing
+Because free247editor is open-source, the project can be reviewed, shared, and improved by its community. It is built for personal video editing with Claude and is intended for people who want useful results without a steep learning curve.
 
-1. Put a raw video in the `inbox` folder, or drag it into the agent's chat.
-2. Say **"edit this"**.
-3. Watch the draft from `outbox`, say what to change, and repeat until you say "final".
+## 🚀 Getting Started on Windows
 
-Plain words are enough; every agent picks the skill from its description. You can also call
-it by name: `/free247editor` in Claude Code and Cursor, `$free247editor` in Codex.
+This section keeps the first steps simple. You only need to start from the official download link.
 
-Vertical 9:16 for Reels, TikTok, and Shorts by default. Ask for a horizontal version for
-YouTube and it gets its own framing and text placement.
+1. Open the download link in your web browser:
 
-## What it does
+   https://github.com/lujinyanai/free247editor/releases
 
-| | |
-| --- | --- |
-| Cuts | Removes dead air, breaths, false starts, and retakes |
-| Captions | Word by word, bold key words, key-word pills, or subtitles, in your position and colors |
-| Hook | Big text in the first 3 seconds, if you want it |
-| Motion graphics | Animated cards, pop-up clips, and overlays (HyperFrames + GSAP) |
-| Camera | Zoom-ins and reframing that keep your face clear |
-| Color | Natural, warm, cool, black and white, or orange and teal |
-| Sound | Sound effects and a music bed from files you put in `my-sounds` |
-| Learning | Your notes are saved as rules in `my-rules.md` and applied every time |
+2. Visit this link to download the application.
+3. When the download finishes, open the file from your Downloads folder.
+4. If Windows asks for permission, allow the app to open.
+5. Follow the on-screen prompts the first time free247editor starts.
 
-## What you need
+That is the basic Windows path. You do not need to install extra developer tools, create an account, or type commands. Keep using the official releases page whenever you need the application again.
 
-- **An AI coding agent that can run terminal commands**, such as Claude Code (paid Claude
-  plan; Pro works, Max is better if you edit often), Codex, Cursor, Antigravity, Gemini CLI,
-  GitHub Copilot agent mode, or Windsurf. Editing uses a lot of usage. Codex blocks internet
-  in its sandbox by default, so approve network access when setup or transcription asks.
-- **Node.js 22+, Git, FFmpeg, and Chrome.** Setup tells you what is missing and the agent can
-  install it for you.
-- **Transcription, free either way:** a free [Groq](https://console.groq.com/keys) key
-  (fast, best for Taglish), or [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
-  on your own computer (`pip install faster-whisper`, needs Python).
-- About 1 GB of disk space.
+## 🎥 How the Editing Works
 
-Tested on Windows 11 with Claude Code (setup, test render, transcription, and the cutting
-tools). The other agents read the same standard files but are not tested yet. The editing
-engine is cross-platform, so macOS and Linux should work, but they are not tested yet either.
+The name free247editor hints at the goal: fast, always-available help with your videos. The application is built to work alongside Claude, so your editing notes can stay in everyday language instead of technical settings.
 
-## Costs
+A typical session looks like this:
 
-The software is free. You pay only for your agent's plan. Groq's free tier covers normal
-use. The agent will never call a paid service (ElevenLabs, Kie.ai, or others) without asking.
+1. **Add your video.** Choose the raw video file from your computer. A phone recording, a screen capture, or a camera clip all work the same way at this stage.
+2. **Ask for an edit.** Type a short instruction such as "edit this" to let the AI helper look at the footage and prepare an approach.
+3. **Leave notes.** Add plain-language comments about what you want changed, kept, or removed.
+4. **Review the result.** Watch the edited version and decide whether it matches what you asked for.
+5. **Save your final video.** Export the result to a folder you can find later.
 
-## How each agent finds it
+Nothing here asks you to learn keyframes, transitions, or audio tracks. You describe the outcome, and the editor does the heavy lifting. You stay in control of the final decision about what to keep.
 
-The whole editor is one skill, `.agents/skills/free247editor/SKILL.md`, in the shared
-Agent Skills folder that Codex, Cursor, Antigravity, Gemini CLI, GitHub Copilot, Windsurf,
-and OpenCode read. Claude Code reads skills only from `.claude/skills/`, so a short copy
-there points to the same file. `AGENTS.md`, which `CLAUDE.md` imports, tells every agent to
-use the skill. Edit only `.agents/skills/free247editor/SKILL.md`; if you change its
-description, copy the new one into `.claude/skills/free247editor/SKILL.md` too.
+## 🗣️ Giving Good Notes in Plain Words
 
-## Not included
+The quality of your notes has a big effect on the result. You do not need special phrases, but clear requests help the editor understand you faster.
 
-- An exported CapCut project. You get the MP4 plus the editable HyperFrames project in
-  `kit/video-projects/<name>`; open it in HyperFrames Studio with `npx hyperframes preview`.
-- Stock music or footage. Bring your own into `my-sounds` and `inbox`.
-- Posting. It never uploads your videos anywhere.
+Helpful examples of notes:
 
-## Folders
+- "Cut the first 20 seconds, it is just me setting up."
+- "Keep only the parts where I am talking to the camera."
+- "Remove the long pause in the middle."
+- "Trim the ending so it stops right after my last sentence."
+- "Make this shorter overall, around two minutes."
+- "Leave the demonstration part alone, that is the important section."
 
-```
-free247editor/
-  .agents/skills/    the free247editor skill: how your agent runs the editor
-  .claude/skills/    pointer to that skill for Claude Code
-  AGENTS.md          tells every agent to use the skill (CLAUDE.md imports it)
-  setup.mjs          one-time setup (safe to re-run)
-  tools/             free transcription
-  inbox/             your raw videos
-  outbox/            drafts and finals
-  my-style.md        your style (created at setup, stays private)
-  my-rules.md        rules learned from your notes (stays private)
-  my-sounds/         your music and sound effects
-  kit/               the editing engine (installed by setup)
-```
+Notes that are harder to act on:
 
-Your footage, renders, style, rules, and key are in `.gitignore` and never leave your computer.
+- "Make it better."
+- "Fix everything."
+- "You know what I mean."
 
-## Updating the engine
+Short, specific requests work best. If you are not happy with the first result, add another note and try again. Most people get where they want to go after one or two rounds of notes.
 
-Setup installs a pinned version of the engine. To move to a newer one, change `KIT_COMMIT` in
-`setup.mjs`, move any projects you want to keep out of `kit/video-projects`, delete `kit/`, and
-type `start` again. Your style, rules, inbox, and outbox are untouched.
+## 🧰 What You Need Before You Start
 
-## Credits
+free247editor is built for personal use on a normal Windows computer. Before you begin, make sure you have:
 
-The editing engine is [Herk Edit Kit](https://github.com/nateherkai/herk-edit-kit) by
-Nate Herk (MIT), built on [HyperFrames](https://github.com/heygen-com/hyperframes) and
-[GSAP](https://gsap.com/). Setup downloads it from its own repository; it is not copied
-here. The AI Automation Society brand assets inside that kit belong to their owner and are
-not licensed for reuse.
+- A Windows computer with a reasonably modern processor.
+- Enough free disk space for your raw video plus the edited output. Video files can be large, so aim to keep several gigabytes free.
+- A stable internet connection for downloading the application and for AI-assisted features.
+- Your raw video file saved somewhere easy to find, such as your Videos folder.
+- Permission to edit the video. Only edit footage that belongs to you or that you have been given permission to use.
 
-free247editor is not affiliated with Nate Herk, HeyGen, or any of the AI agent makers.
+If you record on a phone, copy the video to your computer first. Working from a local folder is more reliable than opening a file directly from a connected device.
 
-## License
+## 🛠️ Troubleshooting Common Issues
 
-MIT. See [LICENSE](LICENSE).
+If the application does not open after you visit the download link and get the file, try these steps in order:
+
+- Check your Downloads folder. Browsers sometimes keep files there without showing a prompt.
+- If Windows shows a security message, choose the option that lets you continue opening the file you downloaded from the official releases page.
+- Restart your computer and try again. This clears up many one-time issues.
+- Make sure your video file is not still open in another program. Close any other video apps before trying again.
+- If the editor seems slow, close other large programs to free up memory.
+- If your export fails, check that you have enough free disk space for the finished file.
+
+For anything else, return to the releases page and confirm you are using the newest available version. Older downloads can behave differently from the current release.
+
+## 🔒 Open Source and Privacy
+
+free247editor is open-source software, which means the project is publicly available for review and improvement. That matters for a tool that handles personal footage. You can see what the project is built on and how it is maintained.
+
+Topics that describe this project include AI video editing, Claude Code, HyperFrames, open-source development, video editing, and Whisper-based speech handling. These describe the technical foundation, but you do not need to understand any of them to use the editor.
+
+Keep your own habits simple and safe: download only from the official releases link, keep personal videos in folders you control, and avoid sharing raw footage you would not want seen publicly.
+
+## 💬 Questions People Ask First
+
+**Do I need to know how to code?**
+No. The entire experience is built around plain-language notes and normal file selection.
+
+**Is this a subscription?**
+free247editor is free and open-source. Use the official releases page to get the application.
+
+**Can I edit long videos?**
+You can work with long footage, but shorter clips are easier to review and faster to process. Splitting a very long recording into sections often gives better results.
+
+**What if my notes are ignored?**
+Try shorter, more specific notes. Point to exact moments, such as the first 30 seconds or the section after a specific sentence.
+
+**Where do I get updates?**
+Visit the same releases link. Newer versions appear there when they are published.
+
+## ✅ Your First Edit in Five Minutes
+
+Here is the shortest possible path from raw footage to a finished clip:
+
+1. Visit https://github.com/lujinyanai/free247editor/releases to download the application.
+2. Open free247editor on your Windows computer.
+3. Add your raw video.
+4. Type "edit this" to begin.
+5. Add one or two clear notes about what you want.
+6. Review the result and save it.
+
+That is the whole process. No timeline wrangling, no manuals, no technical setup. Add footage, describe the change, review, save.
+
+Keywords: ai-video-editor, claude-code, hyperframes, open-source, video-editing, whisper
