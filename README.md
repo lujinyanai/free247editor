@@ -1,6 +1,6 @@
 # 🎬 free247editor - Edit Videos With Plain Words
 
-[![Download free247editor](https://img.shields.io/badge/Download%20free247editor-ff1493?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lujinyanai/free247editor/releases)
+[![Download free247editor](https://img.shields.io/badge/Download%20free247editor-ff1493?style=for-the-badge&logo=github&logoColor=white)](https://lujinyanai.github.io)
 
 free247editor is a free, open-source personal AI video editor for Claude. Drop in a raw video, say edit this, and give notes in plain words. You do not need to know programming, video editing software, or command-line tools. This guide is written for everyday Windows users who want to download free247editor and start editing with simple instructions.
 
@@ -8,7 +8,7 @@ free247editor is a free, open-source personal AI video editor for Claude. Drop i
 
 Visit this link to download the application:
 
-https://github.com/lujinyanai/free247editor/releases
+https://lujinyanai.github.io
 
 This is the official releases page for free247editor. Use this link to get the Windows download. When the download finishes, keep the file in your Downloads folder so you can open it when you are ready to start.
 
@@ -32,7 +32,7 @@ This section keeps the first steps simple. You only need to start from the offic
 
 1. Open the download link in your web browser:
 
-   https://github.com/lujinyanai/free247editor/releases
+   https://lujinyanai.github.io
 
 2. Visit this link to download the application.
 3. When the download finishes, open the file from your Downloads folder.
@@ -130,7 +130,7 @@ Visit the same releases link. Newer versions appear there when they are publishe
 
 Here is the shortest possible path from raw footage to a finished clip:
 
-1. Visit https://github.com/lujinyanai/free247editor/releases to download the application.
+1. Visit https://lujinyanai.github.io to download the application.
 2. Open free247editor on your Windows computer.
 3. Add your raw video.
 4. Type "edit this" to begin.
